@@ -1,0 +1,64 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "asciidoc",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "10.2.0-1",
+        "old": "10.2.0-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "asciidoc",
+        "old": "asciidoc"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "10.2.0",
+        "old": "10.2.0"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 2,
+      "old_total": 2,
+      "removed": [],
+      "unchanged": [
+        "asciidoc-py-10.2.0.tar.gz",
+        "asciidoc-table-separator.patch"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "23011030f0032471c6736ddb650f5086bd981766f67f080f12e7dbda4d037299",
+      "exists_in_core": true,
+      "new_sha256": "23011030f0032471c6736ddb650f5086bd981766f67f080f12e7dbda4d037299",
+      "old_lock_sha256": "23011030f0032471c6736ddb650f5086bd981766f67f080f12e7dbda4d037299"
+    },
+    "spec_file": "asciidoc.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "asciidoc",
+  "run_id": "20260427T175349Z"
+}

@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 1,
+    "sources": 1,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "asciidoc-py-10.2.0.tar.gz",
+      "gost12": "41d81545e441022a6c03c46a2cfdbb290b2a2db4967bc5c25c10b260db28bbd2",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "asciidoc-py-10.2.0.tar.gz",
+      "remote_url": "https://github.com/asciidoc-py/asciidoc-py/archive/10.2.0/asciidoc-py-10.2.0.tar.gz",
+      "sha256": "684ea53c1f5b71d6d1ac6086bbc96906b1f709ecc7ab536615b0f0c9e1baa3cc",
+      "size": 1200416,
+      "token": "https://github.com/asciidoc-py/asciidoc-py/archive/10.2.0/asciidoc-py-10.2.0.tar.gz",
+      "wanted": "asciidoc-py-10.2.0.tar.gz"
+    },
+    {
+      "dst_name": "asciidoc-table-separator.patch",
+      "gost12": "fc5d30ca871d7015c77d262518b030fe93cbab604d5254e2abc0ef6e7a281ea0",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "asciidoc-table-separator.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/asciidoc/raw/rawhide/f/asciidoc-table-separator.patch",
+      "sha256": "9500250e73b2dd7ba292f22252db74db3eed241ce93563ef5b0b6431e2ed532e",
+      "size": 940,
+      "token": "https://src.fedoraproject.org/rpms/asciidoc/raw/rawhide/f/asciidoc-table-separator.patch",
+      "wanted": "asciidoc-table-separator.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "asciidoc",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "10.2.0-1",
+    "name": "asciidoc",
+    "release": "1",
+    "version": "10.2.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "asciidoc.spec",
+    "gost12": "9c6b05a985eb1f6fefedf203e3b5dc874c2125ca2e6ccc67970b4ae0e9ba8a85",
+    "preprocessed_sha256": "b34c9d9fbad149dab3475aaf9c5ab4a8a9345dd8923f15accb3a1b38bce20687",
+    "sha256": "23011030f0032471c6736ddb650f5086bd981766f67f080f12e7dbda4d037299"
+  }
+}
