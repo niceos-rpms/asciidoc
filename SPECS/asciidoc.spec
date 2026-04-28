@@ -7,7 +7,6 @@ Summary(ru):    Генератор документов на основе тек
 License:        GPL-2.0-or-later
 URL:            https://asciidoc.org/
 Source0:        https://github.com/asciidoc-py/asciidoc-py/archive/%{version}/%{name}-py-%{version}.tar.gz
-Patch0:         https://src.fedoraproject.org/rpms/asciidoc/raw/rawhide/f/asciidoc-table-separator.patch
 
 Packager:       NICE SOFT GROUP LLC (ООО "НАЙС СОФТ ГРУПП") 5024245440 <niceos@ncsgp.ru>
 Vendor:         NiceSOFT
