@@ -1,5 +1,9 @@
 {
-  "actions": [],
+  "actions": [
+    "source_added:asciidoc-py-10.2.0.tar.gz",
+    "lock_written",
+    "metadata_written"
+  ],
   "diff": {
     "package": "asciidoc",
     "package_fields": {
@@ -43,10 +47,10 @@
     },
     "spec": {
       "changed_vs_dst": false,
-      "changed_vs_lock": false,
-      "dst_sha256": "23011030f0032471c6736ddb650f5086bd981766f67f080f12e7dbda4d037299",
+      "changed_vs_lock": true,
+      "dst_sha256": "c5cdc70cbfb3bc5a608076b430725423549812111c7554f806110aefcb63cc25",
       "exists_in_core": true,
-      "new_sha256": "23011030f0032471c6736ddb650f5086bd981766f67f080f12e7dbda4d037299",
+      "new_sha256": "c5cdc70cbfb3bc5a608076b430725423549812111c7554f806110aefcb63cc25",
       "old_lock_sha256": "23011030f0032471c6736ddb650f5086bd981766f67f080f12e7dbda4d037299"
     },
     "spec_file": "asciidoc.spec",
@@ -60,5 +64,5 @@
   },
   "mode": "update",
   "package": "asciidoc",
-  "run_id": "20260427T175349Z"
+  "run_id": "20260428T141927Z"
 }

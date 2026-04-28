@@ -51,13 +51,13 @@
     }
   },
   "last_diff_summary": {
-    "has_changes": false,
+    "has_changes": true,
     "sources_added": 0,
     "sources_changed_same_name": 0,
     "sources_removed": 0,
-    "spec_changed": false
+    "spec_changed": true
   },
-  "lock_sha256": "5fe6cdc4270601d425bc9d007e67083fb17302802a50560a70cfcd87c2112432",
+  "lock_sha256": "fb3561e04f539c70cedc5f6742187fa0fdec0c841f855ad79d7d17a4d25d18df",
   "metadata_format": 2,
   "package_dir": "asciidoc",
   "package_dir_policy": "spec-basename",
@@ -110,12 +110,12 @@
   "spec": {
     "epoch": null,
     "evr": "10.2.0-1",
-    "gost12": "9c6b05a985eb1f6fefedf203e3b5dc874c2125ca2e6ccc67970b4ae0e9ba8a85",
+    "gost12": "36550110841da9647493f1349a9b62cce8bd2ea146fddddd5223ef9282cca2fd",
     "license": "GPL-2.0-or-later",
     "name_tag": "asciidoc",
-    "preprocessed_sha256": "b34c9d9fbad149dab3475aaf9c5ab4a8a9345dd8923f15accb3a1b38bce20687",
+    "preprocessed_sha256": "8e6f26243fd6077ea42096f3228c00f0afbc730c0d018e50b03133841ad6b392",
     "release": "1",
-    "sha256": "23011030f0032471c6736ddb650f5086bd981766f67f080f12e7dbda4d037299",
+    "sha256": "c5cdc70cbfb3bc5a608076b430725423549812111c7554f806110aefcb63cc25",
     "summary": "Text based document generation",
     "url": "https://asciidoc.org/",
     "version": "10.2.0"

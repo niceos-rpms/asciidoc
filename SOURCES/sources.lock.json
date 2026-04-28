@@ -47,8 +47,8 @@
   },
   "spec": {
     "file": "asciidoc.spec",
-    "gost12": "9c6b05a985eb1f6fefedf203e3b5dc874c2125ca2e6ccc67970b4ae0e9ba8a85",
-    "preprocessed_sha256": "b34c9d9fbad149dab3475aaf9c5ab4a8a9345dd8923f15accb3a1b38bce20687",
-    "sha256": "23011030f0032471c6736ddb650f5086bd981766f67f080f12e7dbda4d037299"
+    "gost12": "36550110841da9647493f1349a9b62cce8bd2ea146fddddd5223ef9282cca2fd",
+    "preprocessed_sha256": "8e6f26243fd6077ea42096f3228c00f0afbc730c0d018e50b03133841ad6b392",
+    "sha256": "c5cdc70cbfb3bc5a608076b430725423549812111c7554f806110aefcb63cc25"
   }
 }
