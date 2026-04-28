@@ -1,5 +1,5 @@
 Name:           asciidoc
-Version:        10.2.0
+Version:        10.2.1
 Release:        1%{?dist}
 Summary:        Text based document generation
 Summary(ru):    Генератор документов на основе текста
@@ -146,5 +146,10 @@ ln -sfn %{_bindir}/asciidoc %{buildroot}%{_bindir}/asciidoc3
 %{_sysconfdir}/asciidoc/stylesheets
 
 %changelog
+* Tue Apr 28 2026 NiceOS Team <support@niceos.ru> - 10.2.1-1
+- EN: - Update to version 10.2.1 with bug fixes for table separator escaping
+- RU: - Обновление до версии 10.2.1 с исправлением ошибок в разделителях таблиц
+
+
 * Fri Jan 09 2026 NiceOS Team <niceos@ncsgp.ru> - 10.2.0-1
 - Initial build for NiceOS (Первая сборка для НАЙС.ОС)
