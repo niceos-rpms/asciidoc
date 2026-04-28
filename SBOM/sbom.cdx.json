@@ -23,29 +23,29 @@
         },
         {
           "name": "niceos:evr",
-          "value": "10.2.0-1"
+          "value": "10.2.1-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "c5cdc70cbfb3bc5a608076b430725423549812111c7554f806110aefcb63cc25"
+          "value": "1c1ba198c66eaa912092d263b1654fe9b84665c2fdeec7b8d299442b1f04985f"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "fb3561e04f539c70cedc5f6742187fa0fdec0c841f855ad79d7d17a4d25d18df"
+          "value": "1a2c1eebf927140659f8a9b843b34671f21e11453449bc8e2a73e4c8514f9a9a"
         }
       ],
-      "purl": "pkg:rpm/asciidoc@10.2.0-1",
+      "purl": "pkg:rpm/asciidoc@10.2.1-1",
       "type": "library",
-      "version": "10.2.0-1"
+      "version": "10.2.1-1"
     },
     {
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "684ea53c1f5b71d6d1ac6086bbc96906b1f709ecc7ab536615b0f0c9e1baa3cc"
+          "content": "8e1fb9691952cc4f13357e1ef58172e566c5f88e3c44222d4a8693585f884507"
         }
       ],
-      "name": "asciidoc-py-10.2.0.tar.gz",
+      "name": "asciidoc-py-10.2.1.tar.gz",
       "properties": [
         {
           "name": "niceos:source_kind",
@@ -57,39 +57,11 @@
         },
         {
           "name": "niceos:source_token",
-          "value": "https://github.com/asciidoc-py/asciidoc-py/archive/10.2.0/asciidoc-py-10.2.0.tar.gz"
+          "value": "https://github.com/asciidoc-py/asciidoc-py/archive/10.2.1/asciidoc-py-10.2.1.tar.gz"
         },
         {
           "name": "niceos:pool_path",
-          "value": "asciidoc-py-10.2.0.tar.gz"
-        }
-      ],
-      "type": "file"
-    },
-    {
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "9500250e73b2dd7ba292f22252db74db3eed241ce93563ef5b0b6431e2ed532e"
-        }
-      ],
-      "name": "asciidoc-table-separator.patch",
-      "properties": [
-        {
-          "name": "niceos:source_kind",
-          "value": "Patch"
-        },
-        {
-          "name": "niceos:source_index",
-          "value": "0"
-        },
-        {
-          "name": "niceos:source_token",
-          "value": "https://src.fedoraproject.org/rpms/asciidoc/raw/rawhide/f/asciidoc-table-separator.patch"
-        },
-        {
-          "name": "niceos:pool_path",
-          "value": "asciidoc-table-separator.patch"
+          "value": "asciidoc-py-10.2.1.tar.gz"
         }
       ],
       "type": "file"
@@ -118,20 +90,20 @@
         },
         {
           "name": "niceos:evr",
-          "value": "10.2.0-1"
+          "value": "10.2.1-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "c5cdc70cbfb3bc5a608076b430725423549812111c7554f806110aefcb63cc25"
+          "value": "1c1ba198c66eaa912092d263b1654fe9b84665c2fdeec7b8d299442b1f04985f"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "fb3561e04f539c70cedc5f6742187fa0fdec0c841f855ad79d7d17a4d25d18df"
+          "value": "1a2c1eebf927140659f8a9b843b34671f21e11453449bc8e2a73e4c8514f9a9a"
         }
       ],
-      "purl": "pkg:rpm/asciidoc@10.2.0-1",
+      "purl": "pkg:rpm/asciidoc@10.2.1-1",
       "type": "library",
-      "version": "10.2.0-1"
+      "version": "10.2.1-1"
     },
     "tools": [
       {

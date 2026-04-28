@@ -1,6 +1,9 @@
 {
   "actions": [
-    "source_added:asciidoc-py-10.2.0.tar.gz",
+    "source_added:asciidoc-py-10.2.1.tar.gz",
+    "orphan_moved:asciidoc-table-separator.patch",
+    "sources_sha256_written",
+    "sources_gost_written",
     "lock_written",
     "metadata_written"
   ],
@@ -13,8 +16,8 @@
         "old": null
       },
       "evr": {
-        "changed": false,
-        "new": "10.2.0-1",
+        "changed": true,
+        "new": "10.2.1-1",
         "old": "10.2.0-1"
       },
       "name": {
@@ -28,30 +31,32 @@
         "old": "1"
       },
       "version": {
-        "changed": false,
-        "new": "10.2.0",
+        "changed": true,
+        "new": "10.2.1",
         "old": "10.2.0"
       }
     },
     "sources": {
-      "added": [],
+      "added": [
+        "asciidoc-py-10.2.1.tar.gz"
+      ],
       "changed_same_name": [],
       "kind_or_index_changed": [],
-      "new_total": 2,
+      "new_total": 1,
       "old_total": 2,
-      "removed": [],
-      "unchanged": [
+      "removed": [
         "asciidoc-py-10.2.0.tar.gz",
         "asciidoc-table-separator.patch"
-      ]
+      ],
+      "unchanged": []
     },
     "spec": {
       "changed_vs_dst": false,
       "changed_vs_lock": true,
-      "dst_sha256": "c5cdc70cbfb3bc5a608076b430725423549812111c7554f806110aefcb63cc25",
+      "dst_sha256": "1c1ba198c66eaa912092d263b1654fe9b84665c2fdeec7b8d299442b1f04985f",
       "exists_in_core": true,
-      "new_sha256": "c5cdc70cbfb3bc5a608076b430725423549812111c7554f806110aefcb63cc25",
-      "old_lock_sha256": "23011030f0032471c6736ddb650f5086bd981766f67f080f12e7dbda4d037299"
+      "new_sha256": "1c1ba198c66eaa912092d263b1654fe9b84665c2fdeec7b8d299442b1f04985f",
+      "old_lock_sha256": "c5cdc70cbfb3bc5a608076b430725423549812111c7554f806110aefcb63cc25"
     },
     "spec_file": "asciidoc.spec",
     "status": "existing"
@@ -64,5 +69,5 @@
   },
   "mode": "update",
   "package": "asciidoc",
-  "run_id": "20260428T141927Z"
+  "run_id": "20260428T142001Z"
 }

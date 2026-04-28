@@ -26,7 +26,7 @@
       "source-highlight"
     ],
     "Requires": [
-      "asciidoc = 10.2.0-1",
+      "asciidoc = 10.2.1-1",
       "dblatex",
       "docbook-style-xsl",
       "graphviz",
@@ -41,7 +41,7 @@
     "version": "4.0"
   },
   "identifiers": {
-    "purl_rpm": "pkg:rpm/asciidoc@10.2.0-1"
+    "purl_rpm": "pkg:rpm/asciidoc@10.2.1-1"
   },
   "language_ecosystems": {
     "pypi": {
@@ -52,12 +52,12 @@
   },
   "last_diff_summary": {
     "has_changes": true,
-    "sources_added": 0,
+    "sources_added": 1,
     "sources_changed_same_name": 0,
-    "sources_removed": 0,
+    "sources_removed": 2,
     "spec_changed": true
   },
-  "lock_sha256": "fb3561e04f539c70cedc5f6742187fa0fdec0c841f855ad79d7d17a4d25d18df",
+  "lock_sha256": "1a2c1eebf927140659f8a9b843b34671f21e11453449bc8e2a73e4c8514f9a9a",
   "metadata_format": 2,
   "package_dir": "asciidoc",
   "package_dir_policy": "spec-basename",
@@ -79,46 +79,34 @@
   "sources": {
     "items": [
       {
-        "dst_name": "asciidoc-py-10.2.0.tar.gz",
-        "gost12": "41d81545e441022a6c03c46a2cfdbb290b2a2db4967bc5c25c10b260db28bbd2",
+        "dst_name": "asciidoc-py-10.2.1.tar.gz",
+        "gost12": "d5ed49302fcefdeeda677046afe402b0b6fe1703a4e6f6800c8ddc7c3a1b6664",
         "index": 0,
         "kind": "Source",
-        "pool_path": "asciidoc-py-10.2.0.tar.gz",
-        "remote_url": "https://github.com/asciidoc-py/asciidoc-py/archive/10.2.0/asciidoc-py-10.2.0.tar.gz",
-        "sha256": "684ea53c1f5b71d6d1ac6086bbc96906b1f709ecc7ab536615b0f0c9e1baa3cc",
-        "size": 1200416,
-        "token": "https://github.com/asciidoc-py/asciidoc-py/archive/10.2.0/asciidoc-py-10.2.0.tar.gz",
-        "wanted": "asciidoc-py-10.2.0.tar.gz"
-      },
-      {
-        "dst_name": "asciidoc-table-separator.patch",
-        "gost12": "fc5d30ca871d7015c77d262518b030fe93cbab604d5254e2abc0ef6e7a281ea0",
-        "index": 0,
-        "kind": "Patch",
-        "pool_path": "asciidoc-table-separator.patch",
-        "remote_url": "https://src.fedoraproject.org/rpms/asciidoc/raw/rawhide/f/asciidoc-table-separator.patch",
-        "sha256": "9500250e73b2dd7ba292f22252db74db3eed241ce93563ef5b0b6431e2ed532e",
-        "size": 940,
-        "token": "https://src.fedoraproject.org/rpms/asciidoc/raw/rawhide/f/asciidoc-table-separator.patch",
-        "wanted": "asciidoc-table-separator.patch"
+        "pool_path": "asciidoc-py-10.2.1.tar.gz",
+        "remote_url": "https://github.com/asciidoc-py/asciidoc-py/archive/10.2.1/asciidoc-py-10.2.1.tar.gz",
+        "sha256": "8e1fb9691952cc4f13357e1ef58172e566c5f88e3c44222d4a8693585f884507",
+        "size": 1200284,
+        "token": "https://github.com/asciidoc-py/asciidoc-py/archive/10.2.1/asciidoc-py-10.2.1.tar.gz",
+        "wanted": "asciidoc-py-10.2.1.tar.gz"
       }
     ],
-    "patches_total": 1,
+    "patches_total": 0,
     "sources_total": 1,
-    "total": 2
+    "total": 1
   },
   "spec": {
     "epoch": null,
-    "evr": "10.2.0-1",
-    "gost12": "36550110841da9647493f1349a9b62cce8bd2ea146fddddd5223ef9282cca2fd",
+    "evr": "10.2.1-1",
+    "gost12": "5b7874cdb2c7f445c52822fd147b2ce29f073112b6938c3d33636b0723f63af7",
     "license": "GPL-2.0-or-later",
     "name_tag": "asciidoc",
-    "preprocessed_sha256": "8e6f26243fd6077ea42096f3228c00f0afbc730c0d018e50b03133841ad6b392",
+    "preprocessed_sha256": "b8648fca920fe7ca373aad42a8097c86519b26507c1683273d3bef0d27ccd7aa",
     "release": "1",
-    "sha256": "c5cdc70cbfb3bc5a608076b430725423549812111c7554f806110aefcb63cc25",
+    "sha256": "1c1ba198c66eaa912092d263b1654fe9b84665c2fdeec7b8d299442b1f04985f",
     "summary": "Text based document generation",
     "url": "https://asciidoc.org/",
-    "version": "10.2.0"
+    "version": "10.2.1"
   },
   "upstream_hints": {
     "github": [
@@ -127,8 +115,7 @@
     "gitlab": [],
     "hosts": [
       "asciidoc.org",
-      "github.com",
-      "src.fedoraproject.org"
+      "github.com"
     ]
   }
 }
